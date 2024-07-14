@@ -1,6 +1,7 @@
 # How to run project
 
-1. You can run Cypress tests with browser by running command `npm run cy:open` in terminal (all scripts are in package.json file [here](https://github.com/Maria-Sos/fetch-test/blob/main/package.json)
+1. You can run Cypress tests with browser by running command `npm run cy:open` in terminal 
+(all scripts are in package.json file [here](https://github.com/Maria-Sos/fetch-test/blob/main/package.json))
 
 2. Or you can run Cypress tests in headless mode by running command `npm run cy:run` in terminal
 
