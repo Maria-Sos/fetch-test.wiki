@@ -12,3 +12,4 @@
 4. In your terminal/prompt create directory `mkdir fetch-test`
 5. Go to created directory: `cd fetch-test`
 6. Clone repository to your folder: `git clone <the link to the repository>`
+7. Run Cypress tests (see instructions [here](https://github.com/Maria-Sos/fetch-test/wiki/Run-project))
